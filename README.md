@@ -36,18 +36,18 @@ Clean architecture, optimized performance, and original logic—every line of co
 
 Here are a few projects that best represent my skillset:
 
-### 1. NFT Marketplace (👥 Team Collaboration Project)
+### 1. **Hospital Bed Allocation**
+- **Description**: Resource optimization engine using constraint satisfaction and backtracking search to dynamically allocate hospital beds based on triage priority and medical requirements.
+- **Stack**: Python, CSP Backtracking, Streamlit
+- **Links**: [Live Demo](https://hospital-bed-allocation.streamlit.app) • [GitHub](https://github.com/Saikrishna-dev-oss/hospital-bed-allocation)
 
-* **Focus:** Decentralization, Web3 integration, collaborative software development.
-* **Description:** A proof-of-concept for a decentralized NFT trading platform, demonstrating proficiency in Web3 concepts and large-scale team development.
-* **Technologies:** Python, Web3.py, [Relevant Frontend Tech]
+---
 
-### 2. Slot Game in Java 🎰
+### 2. **AI Code Review Agent**
+- **Description**: Automated code intelligence platform with GitHub repository ingestion, Monaco editor integration, and LLM-driven static code reviews for vulnerability detection.
+- **Stack**: FastAPI, React / Vite, Monaco Editor, SQLite
+- **Links**: [Frontend Repo](https://github.com/Saikrishna-dev-oss/ai-code-reviewer-agent-frontend) • [Backend Repo](https://github.com/Saikrishna-dev-oss/ai-code-reviewer-agent-backend)
 
-* **Focus:** **Object-Oriented Programming (OOP)** and **GUI Implementation**.
-* **Description:** A classic slot machine game built using Java, showcasing strong understanding of class structure, random number generation, and user interface development with Java's GUI libraries.
-* **Technologies:** **Java**, **Swing/JavaFX**, OOP principles, Randomization algorithms.
-* 
 ---
 
 
