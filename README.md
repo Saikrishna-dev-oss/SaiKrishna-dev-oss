@@ -72,32 +72,6 @@ An intelligent resource optimization engine that uses backtracking search and co
 **[Live Demo](https://hospital-bed-allocation.streamlit.app)** · **[Repository](https://github.com/Saikrishna-dev-oss/hospital-bed-allocation)**
 
 ---
-## GitHub Pulse
-
-A quick look at the repositories, languages, and contribution patterns behind my profile.
-
-<br />
-
-<div align="center">
-
-<img src="https://img.shields.io/github/followers/Saikrishna-dev-oss?style=for-the-badge&logo=github&label=Followers&color=2563eb" alt="Followers" />
-<img src="https://img.shields.io/badge/Public%20Repos-16-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="Public Repos" />
-
-</div>
-
-<br />
-
-<div align="center">
-
-<img src="https://ghstats.dev/api/card?username=Saikrishna-dev-oss&size=default&hide=issues%2Cstreak%2Cweek%2Ctrend%2Cavg%2Cactive_day%2Cgrade%2Cfollowers&custom_title=This%20Year%20on%20GitHub" alt="Saikrishna-dev-oss yearly GitHub stats" />
-
-<br /><br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Saikrishna-dev-oss&bg_color=ffffff00&color=2563eb&line=0f766e&point=f97316&hide_border=true&area=true" alt="Saikrishna-dev-oss activity graph" />
-
-</div>
-
----
 ## Strengths
 
 | Focus Area | What It Looks Like |
